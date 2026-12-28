@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaviya Dharshini G | Portfolio</title>
+<style>
+  :root { --bg:#faf9f7; --fg:#1d1d24; --mute:#5d5d6b; --card:#fff; --line:#e4e1dc; --accent:#5b3fd1; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14141a; --fg:#ececf2; --mute:#a5a5b5; --card:#1d1d26; --line:#30303c; --accent:#a996ff; } }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--bg); color:var(--fg); font:16px/1.65 system-ui,sans-serif; }
+  .wrap { max-width:920px; margin:auto; padding:0 20px; }
+  nav { display:flex; flex-wrap:wrap; gap:18px; padding-top:20px; }
+  a { color:var(--accent); }
+  header { padding:64px 0 24px; }
+  h1 { font-size:clamp(2rem,7vw,3.4rem); line-height:1.1; }
+  header p { color:var(--mute); max-width:600px; margin:14px 0 22px; font-size:1.1rem; }
+  .btn { display:inline-block; border:1px solid var(--accent); border-radius:8px; padding:8px 18px; margin:0 8px 8px 0; text-decoration:none; }
+  section { padding-top:48px; }
+  h2 { border-bottom:1px solid var(--line); padding-bottom:8px; margin-bottom:20px; }
+  .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); align-items:start; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; }
+  .tech { color:var(--accent); font-size:.85rem; margin-top:12px; }
+  ul { padding-left:20px; }
+  li { margin-bottom:8px; }
+  footer { padding:48px 0 32px; color:var(--mute); }
+  [hidden] { display:none !important; }
+  button { font:inherit; cursor:pointer; background:var(--card); color:var(--fg); border:1px solid var(--line); border-radius:8px; padding:6px 14px; }
+  button[aria-pressed="true"] { background:var(--accent); color:var(--bg); border-color:var(--accent); }
+  .filters { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
+  details { margin-top:12px; } summary { cursor:pointer; color:var(--accent); } h4 { margin-top:12px; }
+  pre { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:16px; white-space:pre-wrap; overflow-wrap:anywhere; margin-top:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="#projects">Projects</a><a href="#demo">AES demo</a><a href="#experience">Experience</a><a href="#achievements">Achievements</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <header>
+    <h1>Kaviya Dharshini G</h1>
+    <p>I build voice-first web apps and embedded systems. Electronics Engineering (VLSI) undergraduate at Chennai Institute of Technology, 2024–2028.</p>
+    <a class="btn" href="https://github.com/Kaviya-dharshini1005">GitHub</a>
+    <a class="btn" href="https://linkedin.com/in/kaviya-dharshini-3abb67320">LinkedIn</a>
+  </header>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="filters">
+      <button data-f="all" aria-pressed="true">All</button><button data-f="software" aria-pressed="false">Software</button><button data-f="embedded" aria-pressed="false">Embedded AI</button><button data-f="hardware" aria-pressed="false">Hardware</button>
+    </div>
+    <div class="grid">
+    <article class="card" data-cat="software">
+      <h3>Kettanga</h3>
+      <p>A voice-first missed-sales tracker for kirana stores.</p>
+      <p class="tech">JavaScript · Web Speech API · PWA · Open Food Facts</p>
+      <details>
+        <summary>Read the case study</summary>
+        <h4>Problem</h4><p>Shop owners rarely have time to type what customers asked for but could not buy, so that demand goes unrecorded.</p>
+        <h4>What I built</h4><ul><li>Voice logging in Tamil, Hindi, Telugu, Malayalam, Kannada and English.</li><li>Matching across multiple recognition guesses, using cross-script phonetic and edit-distance matching for brand names.</li><li>Pack size kept separate from customer count.</li><li>Spoken yes/no confirmation, a brand check against Open Food Facts, and an already-in-stock filter.</li><li>Supplier lists pre-filled in WhatsApp, lost-sales estimates, on-device storage and offline support.</li></ul>
+        <h4>Where it stands</h4><p>Finalist in the national-level Scaler × Wispr Flow Build Out Loud hackathon, top 500 of 5,000+ builds.</p>
+      </details>
+      <!-- Add links: <a href="URL">GitHub</a> · <a href="URL">Live demo</a> -->
+    </article>
+    <article class="card" data-cat="software">
+      <h3>InteractUp Reimagined</h3>
+      <p>A story-driven redesign of a public-speaking community website.</p>
+      <p class="tech">HTML · CSS · JavaScript · Canvas · SVG · Web Audio</p>
+      <details>
+        <summary>Read the case study</summary>
+        <h4>Problem</h4><p>The original site had valuable features in a dense, dashboard-like layout that could feel heavy to a nervous student.</p>
+        <h4>What I built</h4><ul><li>A spotlight hero and a scroll journey where a character walks an SVG path to the stage.</li><li>A 30-second speaking challenge with a live waveform; nothing is recorded or uploaded.</li><li>A three-question matchmaker that leads to a pre-filled WhatsApp message.</li><li>Responsive layout, keyboard focus styles and reduced-motion support.</li></ul>
+        <h4>Where it stands</h4><p>Round 1 entry to the InteractUp Nexus National Hackathon. I led the concept and UX.</p>
+      </details>
+      <!-- Add links: <a href="URL">GitHub</a> · <a href="URL">Live demo</a> -->
+    </article>
+    <article class="card" data-cat="embedded">
+      <h3>Edge AI Water Quality Monitor</h3>
+      <p>On-device anomaly detection for water quality.</p>
+      <p class="tech">STM32H533RE · μT-Kernel 3.0 · Autoencoder</p>
+      <details>
+        <summary>Read the case study</summary>
+        <h4>Problem</h4><p>Water quality problems need to be caught on the device, without reacting to every noisy reading.</p>
+        <h4>What I built</h4><ul><li>pH, TDS and turbidity sensing on an STM32H533RE.</li><li>A compact autoencoder with reconstruction-error and slope-based detection.</li><li>Confidence-based confirmation and dynamic task-priority scheduling.</li></ul>
+        <h4>Where it stands</h4><p>92% anomaly-detection accuracy.</p>
+      </details>
+      <!-- Add links: <a href="URL">GitHub</a> · <a href="URL">Live demo</a> -->
+    </article>
+    <article class="card" data-cat="hardware">
+      <h3>AES-128/256 Encryption Core</h3>
+      <p>An iterative AES core for FPGA targets.</p>
+      <p class="tech">RTL design · FIPS-197</p>
+      <details>
+        <summary>Read the case study</summary>
+        <h4>Problem</h4><p>IoT and edge devices need encryption while reusing limited hardware.</p>
+        <h4>What I built</h4><ul><li>A shared round-function datapath with state and key registers.</li><li>On-the-fly key expansion and a finite-state-machine controller.</li></ul>
+        <h4>Where it stands</h4><p>AES-128 encryption and decryption and AES-256 encryption matched FIPS-197 vectors in simulation. Paper accepted at IEEE EmergIN' 2027. FPGA resource, timing and power measurements are the next step.</p>
+      </details>
+      <!-- Add links: <a href="URL">GitHub</a> · <a href="URL">Live demo</a> -->
+    </article>
+    <article class="card" data-cat="hardware">
+      <h3>Thermal-Aware 3D NoC Router</h3>
+      <p>Routing that steers packets around hot regions.</p>
+      <p class="tech">Verilog · FPGA</p>
+      <details>
+        <summary>Read the case study</summary>
+        <h4>Problem</h4><p>Hotspots in stacked chips affect reliability and performance.</p>
+        <h4>What I built</h4><ul><li>Adaptive routing that reroutes away from high-temperature regions.</li><li>An FPGA prototype showing live packet flow and link re-selection.</li></ul>
+        <h4>Where it stands</h4><p>95% hotspot-avoidance effectiveness under simulated thermal stress.</p>
+      </details>
+      <!-- Add links: <a href="URL">GitHub</a> · <a href="URL">Live demo</a> -->
+    </article>
+    </div>
+  </section>
+
+  <section id="demo">
+    <h2>Try AES: the FIPS-197 test</h2>
+    <p>Encrypt the standard example block and compare it with the published answer. This runs in your browser's Web Crypto library, not on my hardware core.</p>
+    <p><button data-bits="128">Run AES-128</button> <button data-bits="256">Run AES-256</button></p>
+    <pre id="out" aria-live="polite">Choose a key size.</pre>
+  </section>
+
+  <section id="experience">
+    <h2>Experience and publication</h2>
+    <ul>
+      <li><b>eSim Semester-Long Internship, IIT Bombay</b> (Feb–Jun 2026): designed 10+ digital IC schematics and contributed subcircuit models to the open-source FOSSEE/eSim project.</li>
+      <li><b>Intern, Rotork</b> (May–Jun 2025): tested solar panels for performance, reliability and durability.</li>
+      <li><b>IEEE EmergIN' 2027</b>: paper on functional verification of an AES-128/256 core, accepted for presentation.</li>
+      <li><b>Media Committee Head, Si Verse</b> department newsletter.</li>
+      <li><b>Volunteer, Acquaint</b> (2026–present).</li>
+    </ul>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <div class="grid">
+      <article class="card"><p class="tech">National-level hackathon</p><h3>Scaler × Wispr Flow Build Out Loud Finalist</h3><p>Kettanga reached the finale: top 500 of 5,000+ builds, from 1 lakh+ registrations. I presented it to industry jurors.</p></article>
+      <article class="card"><p class="tech">International · 215 entries</p><h3>TRON Programming Contest 2026 Finalist, Japan</h3><p>Shortlisted among 98 of 215 entries (from Japan and overseas) and awarded an STMicroelectronics development board.</p></article>
+      <article class="card"><p class="tech">Global · 120+ countries</p><h3>Global Sustainability Challenge Semi-Finalist</h3><p>Stanford-led challenge with 11,700+ registered students and 1,290+ team submissions. Ongoing.</p></article>
+      <article class="card"><p class="tech">IIITDM Kancheepuram · 593 registrations</p><h3>Top 3 Finalist, E-Summit Ideathon</h3><p>Placed in the top three at the institute's E-Summit ideathon.</p></article>
+      <article class="card"><p class="tech">National · VLSI for All</p><h3>All India Rank 40, IAC Hackathon</h3><p>Ranked 40th in India.</p></article>
+      <article class="card"><p class="tech">ZUUP</p><h3>Far Away 2026 Finalist</h3><p>Reached the final stage.</p></article>
+      <article class="card"><p class="tech">Semiconductor Training Program</p><h3>Outstanding performance, CeNSE, IISc</h3><p>Recognized in the program run with Lam Research and the India Semiconductor Mission.</p></article>
+      <article class="card"><p class="tech">Lille, France · SyCoMoRES team</p><h3>Research internship invitation, Inria</h3><p>Invited to apply for a Summer 2027 Visiting Research Internship, subject to the Charpak Fellowship.</p></article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li><b>Languages:</b> C, Python, JavaScript, HTML, CSS, Verilog</li>
+      <li><b>Web:</b> Web Speech and Web Audio APIs, Canvas, SVG, PWA</li>
+      <li><b>Embedded:</b> STM32, ESP32, μT-Kernel 3.0, UART, SPI, I2C, MQTT</li>
+      <li><b>Hardware and tools:</b> FPGA prototyping, Vivado, Synopsys, eSim, Altium, Git</li>
+    </ul>
+  </section>
+
+  <footer id="contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:dharshkavs07@gmail.com">dharshkavs07@gmail.com</a></p>
+  </footer>
+</div>
+<script>
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll('[data-cat]').forEach(c=>c.hidden=b.dataset.f!=='all'&&c.dataset.cat!==b.dataset.f);
+});
+const hex=a=>[...a].map(x=>x.toString(16).padStart(2,'0')).join('');
+document.querySelectorAll('[data-bits]').forEach(b=>b.onclick=async()=>{
+  const out=document.getElementById('out'), n=b.dataset.bits/8;
+  try{
+    const key=Uint8Array.from({length:n},(_,i)=>i), pt=Uint8Array.from({length:16},(_,i)=>i*17);
+    const k=await crypto.subtle.importKey('raw',key,'AES-CBC',false,['encrypt']);
+    // CBC with a zero IV gives plain AES on the first block
+    const ct=hex(new Uint8Array(await crypto.subtle.encrypt({name:'AES-CBC',iv:new Uint8Array(16)},k,pt)).slice(0,16));
+    const want=n===16?'69c4e0d86a7b0430d8cdb78070b4c55a':'8ea2b7ca516745bfeafc49904b496089';
+    out.textContent=`Plaintext:  ${hex(pt)}\nKey:        ${hex(key)}\nCiphertext: ${ct}\nFIPS-197:   ${want}\n${ct===want?'Match':'No match'}`;
+  }catch(e){out.textContent='This browser cannot run the demo here.';}
+});
+</script>
+</body>
+</html>
